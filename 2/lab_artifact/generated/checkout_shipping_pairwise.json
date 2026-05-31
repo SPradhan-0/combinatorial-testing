@@ -1,0 +1,182 @@
+[
+  {
+    "customer": "guest",
+    "destination": "domestic",
+    "shipping_speed": "standard",
+    "cart_total": "low",
+    "payment": "card",
+    "promo": "none",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "member",
+    "destination": "alaska_hawaii",
+    "shipping_speed": "express",
+    "cart_total": "free_ship_threshold",
+    "payment": "paypal",
+    "promo": "free_shipping",
+    "gift_wrap": "yes",
+    "hazmat": "no"
+  },
+  {
+    "customer": "employee",
+    "destination": "international",
+    "shipping_speed": "express",
+    "cart_total": "high",
+    "payment": "invoice",
+    "promo": "employee_discount",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "employee",
+    "destination": "alaska_hawaii",
+    "shipping_speed": "overnight",
+    "cart_total": "low",
+    "payment": "gift_card",
+    "promo": "employee_discount",
+    "gift_wrap": "yes",
+    "hazmat": "no"
+  },
+  {
+    "customer": "member",
+    "destination": "domestic",
+    "shipping_speed": "pickup",
+    "cart_total": "high",
+    "payment": "invoice",
+    "promo": "none",
+    "gift_wrap": "no",
+    "hazmat": "yes"
+  },
+  {
+    "customer": "guest",
+    "destination": "international",
+    "shipping_speed": "standard",
+    "cart_total": "free_ship_threshold",
+    "payment": "gift_card",
+    "promo": "international_saver",
+    "gift_wrap": "yes",
+    "hazmat": "no"
+  },
+  {
+    "customer": "guest",
+    "destination": "alaska_hawaii",
+    "shipping_speed": "overnight",
+    "cart_total": "high",
+    "payment": "paypal",
+    "promo": "free_shipping",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "employee",
+    "destination": "domestic",
+    "shipping_speed": "pickup",
+    "cart_total": "free_ship_threshold",
+    "payment": "card",
+    "promo": "employee_discount",
+    "gift_wrap": "no",
+    "hazmat": "yes"
+  },
+  {
+    "customer": "member",
+    "destination": "international",
+    "shipping_speed": "standard",
+    "cart_total": "low",
+    "payment": "paypal",
+    "promo": "international_saver",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "employee",
+    "destination": "domestic",
+    "shipping_speed": "express",
+    "cart_total": "low",
+    "payment": "gift_card",
+    "promo": "none",
+    "gift_wrap": "yes",
+    "hazmat": "yes"
+  },
+  {
+    "customer": "guest",
+    "destination": "alaska_hawaii",
+    "shipping_speed": "standard",
+    "cart_total": "high",
+    "payment": "card",
+    "promo": "free_shipping",
+    "gift_wrap": "yes",
+    "hazmat": "yes"
+  },
+  {
+    "customer": "guest",
+    "destination": "international",
+    "shipping_speed": "express",
+    "cart_total": "high",
+    "payment": "card",
+    "promo": "international_saver",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "employee",
+    "destination": "international",
+    "shipping_speed": "standard",
+    "cart_total": "low",
+    "payment": "invoice",
+    "promo": "employee_discount",
+    "gift_wrap": "yes",
+    "hazmat": "no"
+  },
+  {
+    "customer": "member",
+    "destination": "international",
+    "shipping_speed": "standard",
+    "cart_total": "free_ship_threshold",
+    "payment": "gift_card",
+    "promo": "none",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "employee",
+    "destination": "international",
+    "shipping_speed": "standard",
+    "cart_total": "high",
+    "payment": "paypal",
+    "promo": "free_shipping",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "guest",
+    "destination": "alaska_hawaii",
+    "shipping_speed": "overnight",
+    "cart_total": "free_ship_threshold",
+    "payment": "card",
+    "promo": "none",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "guest",
+    "destination": "domestic",
+    "shipping_speed": "pickup",
+    "cart_total": "low",
+    "payment": "paypal",
+    "promo": "none",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  },
+  {
+    "customer": "member",
+    "destination": "international",
+    "shipping_speed": "standard",
+    "cart_total": "low",
+    "payment": "card",
+    "promo": "international_saver",
+    "gift_wrap": "no",
+    "hazmat": "no"
+  }
+]
